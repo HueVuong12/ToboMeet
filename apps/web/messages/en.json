@@ -2389,9 +2389,9 @@
       "5011": "System error, please try again later",
       "40020": "The meeting is full (maximum 100 participants)",
       "40021": "You can only join and create up to 100 rooms",
-      "40022": "A room can have a maximum of 50 channels",
+      "40022": "A room can have a maximum of 100 channels",
       "40023": "A private channel can have a maximum of 100 members",
-      "40024": "The room has reached the maximum number of participants (500 members)",
+      "40024": "The room has reached the maximum number of participants (1000 members)",
       "40029": "The meeting is concluding and saving session data. Please wait a moment and try again."
     }
   },

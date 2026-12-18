@@ -117,7 +117,7 @@ export const ErrorCode: Record<string, ErrorDetail> = {
   },
   MAX_CHANNELS_REACHED: {
     code: 40022,
-    message: "Phòng chỉ có thể có tối đa 50 kênh",
+    message: "Phòng chỉ có thể có tối đa 100 kênh",
     statusCode: 400,
   },
   MAX_PRIVATE_CHANNEL_MEMBERS_REACHED: {
@@ -127,7 +127,7 @@ export const ErrorCode: Record<string, ErrorDetail> = {
   },
   MAX_ROOM_MEMBERS_REACHED: {
     code: 40024,
-    message: "Phòng đã đạt số lượng tối đa (500 người)",
+    message: "Phòng đã đạt số lượng tối đa (1000 người)",
     statusCode: 400,
   },
   POLL_NOT_FOUND: {

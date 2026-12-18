@@ -62,11 +62,11 @@ export class RoomChannelService {
       throw new ForbiddenException("Chỉ chủ phòng mới có quyền tạo kênh mới");
     }
 
-    // Giới hạn tối đa 50 kênh đang hoạt động trong 1 phòng (công khai + riêng tư)
+    // Giới hạn tối đa 100 kênh đang hoạt động trong 1 phòng (công khai + riêng tư)
     const activeChannels = (room.channels || []).filter(isChannelActive);
-    if (activeChannels.length >= 50) {
+    if (activeChannels.length >= 100) {
       throw new BadRequestException(
-        "Phòng đã đạt số lượng kênh tối đa (50 kênh)",
+        "Phòng đã đạt số lượng kênh tối đa (100 kênh)",
       );
     }
 
@@ -350,14 +350,14 @@ export class RoomChannelService {
       existingRoomMember.status === "left";
 
     if (isAddingToRoom) {
-      // Giới hạn tối đa 100 thành viên trong phòng (kênh công khai kế thừa từ giới hạn này)
+      // Giới hạn tối đa 1000 thành viên trong phòng (kênh công khai kế thừa từ giới hạn này)
       const activeMembersCount = room.members.filter(
         (m) =>
           m.status !== "removed" &&
           m.status !== "left",
       ).length;
-      if (activeMembersCount >= 100) {
-        throw new BadRequestException("Phòng đã đạt số lượng tối đa (100 người)");
+      if (activeMembersCount >= 1000) {
+        throw new BadRequestException("Phòng đã đạt số lượng tối đa (1000 người)");
       }
 
       // Giới hạn người dùng được phép tham gia và tạo tối đa 100 phòng họp

@@ -2388,9 +2388,9 @@
       "5011": "Lỗi hệ thống, vui lòng thử lại sau",
       "40020": "Cuộc họp đã đầy người tham gia (tối đa 100 người)",
       "40021": "Bạn chỉ được phép tham gia và tạo tối đa 100 phòng họp",
-      "40022": "Phòng chỉ có thể có tối đa 50 kênh",
+      "40022": "Phòng chỉ có thể có tối đa 100 kênh",
       "40023": "Kênh riêng tư chỉ có thể có tối đa 100 người",
-      "40024": "Phòng đã đạt số lượng tối đa (500 người)",
+      "40024": "Phòng đã đạt số lượng tối đa (1000 người)",
       "40029": "Cuộc họp đang đóng phiên và lưu dữ liệu. Vui lòng đợi trong giây lát rồi thử lại."
     }
   },
